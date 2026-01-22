@@ -1,0 +1,16 @@
+# Virtual environment directory
+.venv/
+
+# Byte-code files
+*.pyc
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Environment variables
+.env
+
+# Base de datos SQLite
+*.sqlite3
+*.db
